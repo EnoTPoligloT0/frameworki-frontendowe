@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+  --brand-bg: #f6f7fb;
+  --brand-fg: #1f2937;
+  --brand-accent: #5b8def;
+  --brand-accent-2: #22b8a0;
+  --brand-muted: #8a94a6;
+
+  font-family: "Poppins", Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--brand-fg);
+  background: radial-gradient(1200px 800px at 10% 0%, #ffffff 0, #f6f7fb 60%, #eef1f7 100%);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: var(--brand-accent); text-decoration: none; }
+a:hover { color: #3f6fdd; text-decoration: underline; }
+
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 10px;
+  border: 1px solid rgba(31,41,55,.12);
+  padding: 0.55em 1.1em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: #fff;
+  color: var(--brand-fg);
+  cursor: pointer;
+  transition: transform .06s ease, box-shadow .2s ease, background-color .2s ease;
+  box-shadow: 0 1px 2px rgba(31,41,55,.06);
+}
+button:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(31,41,55,.08); }
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Bootstrap overrides for a distinct look (Labs 1–4) */
+.navbar.bg-body-tertiary { background: #ffffff !important; border-bottom: 1px solid #eceff5; }
+.navbar .navbar-brand { font-weight: 700; color: var(--brand-fg) !important; }
+.navbar .nav-link { color: var(--brand-muted) !important; }
+.navbar .nav-link:hover { color: var(--brand-accent) !important; }
+
+.container.my-4.bg-dark { background: #ffffff !important; border: 1px solid #eceff5; border-radius: 16px; box-shadow: 0 6px 20px rgba(31,41,55,.06); }
+.card.h-100.shadow-sm.bg-secondary { background: linear-gradient(180deg, #ffffff, #f8fafc) !important; border: 1px solid #eef1f7; }
+.card .card-title { color: #0f172a !important; letter-spacing: .2px; }
+.card .card-text { color: #334155 !important; }
+
+.btn-warning { background: #ffd166 !important; border-color: #f8c94e !important; color: #4a3b00 !important; }
+.btn-danger { background: #ef6b73 !important; border-color: #e25861 !important; }
+.btn-light { background: #e8eefc !important; border-color: #d6e1fb !important; color: #1e3a8a !important; }
+.btn:hover { filter: brightness(0.98); }
+
+/* Forms (Lab 3/4) */
+input, select, textarea { border-radius: 10px !important; border-color: #e3e8f3 !important; }
+input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 0.2rem rgba(91,141,239,.15) !important; border-color: var(--brand-accent) !important; }
+
+/* Utilities */
+.bg-dark { background-color: #fdfefe !important; }
+.bg-secondary { background-color: #ffffff !important; }
+
